@@ -1,0 +1,11 @@
+[package]
+name = "minolang-parser"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
+logos = "0.16.1"
+rowan = "0.17.0"
+
+[lints]
+workspace = true

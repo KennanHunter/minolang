@@ -1,0 +1,9 @@
+[package]
+name = "engine-macros"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
+
+[lib]
+proc-macro = true

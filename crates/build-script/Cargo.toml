@@ -1,0 +1,11 @@
+[package]
+name = "build-script"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
+
+[dev-dependencies]
+
+[lints]
+workspace = true

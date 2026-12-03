@@ -1,0 +1,31 @@
+@name "DT Cannon"
+@description "An opener that sends a T-spin double " |
+    "and T-spin triple in that order"
+@creator TKI
+
+stage "start" {
+    board {
+        ......z...
+        i....zz...
+        i.jjjz....
+        illljoo.ss
+        il...ooss.
+    }
+}
+
+stage "overhang" {
+    board {
+        ..ll??????
+        ...l??????
+        jj.lt?????
+        j..ttti???
+        j...xxixx?
+        oo.xxxixxx
+        oo.xxxixxx
+    }
+}
+
+stage "score" {
+    score T clear 2 with spin
+    score T clear 3 with spin
+}
