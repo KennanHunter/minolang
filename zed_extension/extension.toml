@@ -1,0 +1,6 @@
+id = "mino-lang"
+name = "Mino Lang LSP & Highlighting"
+version = "0.0.1"
+schema_version = 1
+authors = ["Kennan Hunter <contact@kennan.dev>"]
+description = "A extension for editing .minolang files"

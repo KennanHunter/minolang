@@ -1,0 +1,6 @@
+name = "Minolang"
+grammar = "mino-lang"
+path_suffixes = ["mino"]
+line_comments = ["//"]
+hard_tabs = false
+tab_size = 4
